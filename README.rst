@@ -58,5 +58,5 @@ To get more information about available options run::
 Requests for new features and bug reports can be made using the github
 issues_ tracker
 
-.. _download: https://github.com/bedmondmark/crochet-cad/zipball/master
-.. _issues: https://github.com/bedmondmark/crochet-cad/issues
+.. _download: github.com/judy2k/crochet-cad
+.. _issues: github.com/judy2k/crochet-cad
